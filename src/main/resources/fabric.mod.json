@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "danger-disconnect",
+  "version": "1.0.0",
+  "name": "Danger Disconnect",
+  "description": "Автоматически отключает от сервера при обнаружении опасности (войд, лава, низкое HP и т.д.)",
+  "authors": ["NanoAler"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/danger-disconnect/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.nanoaler.DangerDisconnectMod"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11"
+  }
+}
